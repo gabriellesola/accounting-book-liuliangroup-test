@@ -4,7 +4,7 @@
 
 ## 关联 Issue
 
-Closes #Issue编号
+Closes #[填写Issue编号]
 
 ## 测试情况
 
